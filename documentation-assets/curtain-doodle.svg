@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150" role="img" aria-label="Minimal hand-drawn doodle of a person pulling a curtain from left to right">
+  <!-- Clean white background that blends naturally with GitHub light mode -->
+  <rect width="260" height="150" fill="#ffffff"/>
+
+  <!-- Curtain rod (slightly imperfect hand-drawn feel) -->
+  <path d="M 16 20 Q 130 18.5 244 20.5" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="14" cy="20" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <circle cx="246" cy="20.5" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+
+  <!-- Curtain rings on the left side -->
+  <ellipse cx="32" cy="20" rx="2.5" ry="3.5" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <ellipse cx="48" cy="20" rx="2.5" ry="3.5" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <ellipse cx="64" cy="19.8" rx="2.5" ry="3.5" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <ellipse cx="80" cy="19.6" rx="2.5" ry="3.5" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <ellipse cx="96" cy="19.5" rx="2.5" ry="3.5" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <!-- Curtain body pulled toward the left, revealing the right side -->
+  <path d="M 30 23
+           C 28 55, 25 95, 26 128
+           Q 42 132, 56 127
+           Q 72 132, 88 126
+           C 92 102, 98 82, 114 72
+           C 103 56, 98 40, 96 23
+           Z"
+        fill="#faf7f7" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Subtle muted pink inner fold accent -->
+  <path d="M 33 25 C 31 60, 29 94, 30 124 C 36 125, 40 124, 42 123 C 40 90, 42 56, 44 25 Z"
+        fill="#efd5d9" opacity="0.7"/>
+
+  <!-- Hand-drawn curtain pleat / fold lines -->
+  <path d="M 48 25 C 46 60, 44 92, 46 124" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 64 24 C 63 58, 61 90, 63 123" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 80 24 C 81 52, 85 78, 92 104" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Small ground sketch line -->
+  <path d="M 20 132 Q 130 133.5 232 132" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Minimal doodle person standing to the right, pulling the curtain edge from left to right -->
+  <!-- Head -->
+  <circle cx="144" cy="54" r="9.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <!-- Minimal face detail (looking slightly toward the curtain / viewer) -->
+  <circle cx="141" cy="53" r="1" fill="#1a1a1a"/>
+  <circle cx="146" cy="53" r="1" fill="#1a1a1a"/>
+  <path d="M 141.5 57 Q 144 59 146.5 57" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Torso (simple sketchbook coat/shirt outline) -->
+  <path d="M 143 63.5 C 141 78, 139 92, 138 103 L 152 103 C 151 91, 149 77, 146 63.5"
+        fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Left arm reaching back to pull the curtain edge -->
+  <path d="M 141 69 C 131 71, 122 72, 114 72" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Hand gripping curtain -->
+  <circle cx="113.5" cy="72" r="2.2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <!-- Right arm relaxed / gesturing open toward the revealed space -->
+  <path d="M 148 69 C 157 73, 163 79, 168 85" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Legs (walking/pulling stance) -->
+  <path d="M 141 103 C 138 114, 134 123, 131 131" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 149 103 C 152 114, 155 123, 158 131" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Simple shoes -->
+  <path d="M 131 131 L 126 131.5" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 158 131 L 163 131.5" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Subtle motion / reveal lines on the right -->
+  <path d="M 176 62 Q 182 60 186 56" fill="none" stroke="#d8a7b1" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 180 71 Q 188 70 193 68" fill="none" stroke="#d8a7b1" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
