@@ -1,10 +1,6 @@
 <p align="left">
-  <img src="./documentation-assets/curtain-doodle.svg" alt="Animated hand-drawn doodle of a person dragging a curtain to reveal my profile picture" width="280" />
+  <img src="./documentation-assets/curtain-reveal-github.gif" alt="Hand-drawn man opening a curtain to reveal my developer introduction" width="720" />
 </p>
-
-## Hi, I'm Uma Aditya
-
-Full-stack developer building web apps, AI-assisted workflows, and practical developer tools.
 
 ---
 
