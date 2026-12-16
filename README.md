@@ -22,29 +22,6 @@
 
 ---
 
-### Selected Projects
-
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| **[pharmacy-app-suite](https://github.com/Uma-Aditya/pharmacy-app-suite)** | Multi-module pharmacy inventory, outward sales OCR, and supplier PO suite with offline sync | FastAPI, PostgreSQL, Flutter, Drift |
-| **[Performance-Analyzer-Updated-completed](https://github.com/Uma-Aditya/Performance-Analyzer-Updated-completed)** | Academic analytics, AI-generated MCQ tests, PDF reports, and placement portal | FastAPI, React, TypeScript, Gemini |
-| **[my-money-compass](https://github.com/Uma-Aditya/my-money-compass)** | Personal finance tracker with budgets, savings goals, and recurring transactions | React, TypeScript, Tailwind CSS, Supabase |
-| **[Attendence-Manage](https://github.com/Uma-Aditya/Attendence-Manage)** | 7-period institutional attendance tracker with Excel/CSV roster import | JavaScript, Vite, Supabase, SheetJS |
-| **[EcoTrack](https://github.com/Uma-Aditya/EcoTrack-Responsibility-in-Every-Report-Change-in-Every-Action)** | Citizen waste-bin reporting and pickup scheduling with GPS reverse geocoding | React, TypeScript, Tailwind CSS, Supabase |
-| **[job-recommender](https://github.com/Uma-Aditya/job-recommender)** | PDF resume analyzer for skill gaps, career roadmaps, and job fetching with FastMCP | Python, Streamlit, Groq, PyMuPDF |
-| **[LeetCode-Sync-System](https://github.com/Uma-Aditya/LeetCode-Sync-System)** | Chrome MV3 extension + Flask server syncing accepted LeetCode solutions to Git | JavaScript, Python, Flask, GitPython |
-
-<details>
-<summary>More repositories</summary>
-
-- **[Fine-Tuning-LLM](https://github.com/Uma-Aditya/Fine-Tuning-LLM)** — QLoRA fine-tuning of Phi-3 Mini on structured JSON extraction with GGUF export
-- **[shopsmart-your-digital-grocery-store-experience](https://github.com/Uma-Aditya/shopsmart-your-digital-grocery-store-experience)** — MERN e-commerce grocery storefront and admin panel
-- **[StudentClubManager](https://github.com/Uma-Aditya/StudentClubManager)** — Role-based student club management app (Express, MySQL, React)
-- **[TelephoneDirectory](https://github.com/Uma-Aditya/TelephoneDirectory)** — PHP & MySQL employee directory with bulk Excel/CSV upload
-- **[video_frame_extractor](https://github.com/Uma-Aditya/video_frame_extractor)** — Python + FFmpeg batch frame extraction with CSV indexing
-- **[TrainingProgams](https://github.com/Uma-Aditya/TrainingProgams)** — Java & Python DSA, string algorithms, and pattern printing solutions
-
-</details>
 
 ---
 
